@@ -1,16 +1,28 @@
-## Hi there 👋
+Go backend-разработчик (middle+), Санкт-Петербург. Занимаюсь продуктовой разработкой — сервисы на Go, событийные архитектуры, работа с реляционными и NoSQL-хранилищами.
 
-<!--
-**1Str1de1/1Str1de1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+**Что мне интересно в разработке:**
+- Event-driven архитектура — очереди, брокеры сообщений, идемпотентная обработка событий
+- Оптимизация под нагрузку — работа с PostgreSQL, индексы, read-модели, профилирование (`pprof`)
+- Проектирование API — REST и gRPC, контракты между сервисами
+- Диагностика production-инцидентов — метрики, логи, трассировка
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Стек:**
+
+Go, PostgreSQL, Kafka, RabbitMQ, Redis, gRPC, Docker, Kubernetes, GitLab CI
+
+Инструменты и библиотеки: Echo, pgx, sqlc, Goose/golang-migrate, testify, gomock, pprof, Prometheus/Grafana
+
+---
+
+**Сейчас:**
+- В поиске позиции с фокусом на рост по грейду и сложности задач
+- Углубляюсь в distributed systems паттерны и observability-практики
+- Открыт к обсуждению интересных инженерных задач
+
+---
+
+Как связаться: https://t.me/a_asanovvv
